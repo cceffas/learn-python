@@ -2,7 +2,6 @@
 
 ## este repositorio é para registrar cada aprendizado desta incrivel tecnologia
 
-``python`
+```python
 
 print('hello world')
-```
